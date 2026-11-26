@@ -521,13 +521,6 @@ const SITE = {
             "items": [
               "통상 분야 RA 또는 기업 GR 및 통상전략 인턴 지원 준비"
             ]
-          },
-          {
-            "period": "2028",
-            "title": "미국 대학원 진학",
-            "items": [
-              "가을학기 국제관계 및 공공정책 분야 석사 입학을 목표로 준비"
-            ]
           }
         ]
       },
@@ -1075,13 +1068,6 @@ const SITE = {
             "items": [
               "Prepare applications for trade research assistant roles or corporate government relations and trade strategy internships"
             ]
-          },
-          {
-            "period": "2028",
-            "title": "Graduate study in the U.S.",
-            "items": [
-              "Prepare for the goal of fall entry to master's programs in international relations and public policy"
-            ]
           }
         ]
       },
@@ -1547,13 +1533,6 @@ const SITE = {
             "items": [
               "准备申请贸易领域研究助理或企业政府关系与贸易战略实习"
             ]
-          },
-          {
-            "period": "2028",
-            "title": "赴美攻读硕士",
-            "items": [
-              "以秋季进入国际关系与公共政策硕士项目为目标做准备"
-            ]
           }
         ]
       },
@@ -2018,13 +1997,6 @@ const SITE = {
             "title": "貿易與政策領域實務",
             "items": [
               "準備申請貿易領域研究助理或企業政府關係與貿易策略實習"
-            ]
-          },
-          {
-            "period": "2028",
-            "title": "赴美攻讀碩士",
-            "items": [
-              "以秋季進入國際關係與公共政策碩士班為目標做準備"
             ]
           }
         ]
@@ -2504,13 +2476,6 @@ const SITE = {
             "title": "通商と政策分野の実務",
             "items": [
               "通商分野の研究補助、または企業の政府渉外と通商戦略インターンへの応募準備"
-            ]
-          },
-          {
-            "period": "2028",
-            "title": "米国大学院への進学",
-            "items": [
-              "秋学期の国際関係および公共政策分野の修士課程入学を目標に準備"
             ]
           }
         ]
